@@ -68,8 +68,8 @@
   /* ONE corner radius for the whole site. Every panel, card, button and
      frame reads var(--r); only chips, tags, bars and checkboxes use the
      small step, because 10px on a 12px-tall chip turns it into a pill. */
-  --r: 10px;
-  --r-sm: 5px;
+  --r: 0px;
+  --r-sm: 0px;
   --r-btn: var(--r);
   --r-card: var(--r);
 

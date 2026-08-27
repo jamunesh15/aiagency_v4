@@ -141,7 +141,14 @@
     "cal-border": "#E4DED0",
     "cal-border-emphasis": "#D3CAB7",
     "cal-border-subtle": "#E4DED0",
-    "cal-border-booker": "#E4DED0"
+    "cal-border-booker": "#E4DED0",
+    /* Cal's single base radius. Every size it derives (sm, md, lg, xl) comes
+       from this one value, so 0 squares the whole booker: the day cells, the
+       time-slot buttons and the 12h/24h toggle. Their default is 10px.
+       It is the only non-colour variable the embed exposes, and it is the
+       only way in: the booker is a cross-origin iframe, so no CSS of ours
+       can reach it. */
+    "radius": "0px"
   };
 
   Cal.ns.aiagency("ui", {
